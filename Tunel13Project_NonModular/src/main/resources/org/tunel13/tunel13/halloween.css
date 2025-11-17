@@ -1,0 +1,35 @@
+.anchor-pane {
+    -fx-background-color: #0b0f14;
+    -fx-font-family: "Segoe UI";
+}
+
+#lblTitulo, #lblTituloRuleta {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffb300;
+}
+
+.label {
+    -fx-text-fill: #ffb300;
+}
+
+.text-field, .combo-box {
+    -fx-background-color: rgba(0,0,0,0.45);
+    -fx-text-fill: white;
+    -fx-border-color: #ffb300;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to bottom, #ffb300, #cc6600);
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+}
+.button:hover { -fx-scale-x: 1.04; -fx-scale-y: 1.04; }
+
+#lblResultado {
+    -fx-font-size: 32px;
+    -fx-font-weight: 800;
+}

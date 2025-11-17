@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<AnchorPane prefWidth="900.0" prefHeight="600.0"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.tunel13.tunel13.EntradaController"
+            stylesheets="@halloween.css"
+            style="-fx-background-color: black;">
+
+    <children>
+        <ImageView fitWidth="900.0" fitHeight="600.0"
+                   preserveRatio="false" pickOnBounds="true"
+                   AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <image>
+                <Image url="@img/fondo.jpeg"/>
+            </image>
+        </ImageView>
+
+        <Rectangle fill="black" opacity="0.45"
+                   width="900.0" height="600.0"
+                   AnchorPane.topAnchor="0.0" AnchorPane.leftAnchor="0.0"/>
+
+        <VBox alignment="CENTER" spacing="16"
+              maxWidth="420" prefWidth="420"
+              AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+              AnchorPane.leftAnchor="240.0" AnchorPane.rightAnchor="240.0">
+            <children>
+                <Label fx:id="lblTitulo" text="Entra si te atreves"/>
+                <Label fx:id="lblSubtitulo" text="Di quien eres antes de cruzar…"/>
+
+                <GridPane hgap="12" vgap="10" alignment="CENTER">
+                    <columnConstraints>
+                        <ColumnConstraints halignment="RIGHT" percentWidth="40"/>
+                        <ColumnConstraints percentWidth="60"/>
+                    </columnConstraints>
+                    <children>
+                        <Label text="Nombre:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                        <TextField fx:id="txtNombre" prefWidth="180" promptText="Tu nombre"
+                                   GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+                        <Label text="Apellidos:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                        <TextField fx:id="txtApellidos" prefWidth="180" promptText="Tus apellidos"
+                                   GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+                        <Label text="Curso:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                        <ComboBox fx:id="cbCurso" prefWidth="180" promptText="Elige…"
+                                  GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                    </children>
+                </GridPane>
+
+                <Label fx:id="lblError" text="Completa todos los campos antes de entrar…" visible="false"/>
+                <Button fx:id="btnEntrar" text="Te estoy avisando..." onAction="#entrar"
+                        prefWidth="160" maxWidth="160" alignment="CENTER"/>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

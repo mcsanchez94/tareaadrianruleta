@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<AnchorPane prefWidth="900.0" prefHeight="600.0"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.tunel13.tunel13.RuletaController"
+            stylesheets="@halloween.css">
+
+    <children>
+
+        <!--  GIF  -->
+        <ImageView fitWidth="900.0" fitHeight="600.0"
+                   preserveRatio="false"
+                   AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <image>
+                <Image url="@img/fondoruletav2.gif"/>
+            </image>
+        </ImageView>
+
+
+
+        <!-- Mensaje superior -->
+        <Label fx:id="lblAdvertencia"
+               text="Te dije que no entres..."
+               style="-fx-font-size: 22px; -fx-text-fill: #ffb300; -fx-font-weight: bold;"
+               AnchorPane.topAnchor="10.0"
+               AnchorPane.leftAnchor="0.0"
+               AnchorPane.rightAnchor="0.0"
+               alignment="CENTER"/>
+
+        <!-- Cabecera con nombre y curso -->
+        <VBox spacing="6.0" alignment="CENTER"
+              AnchorPane.topAnchor="46.0"
+              AnchorPane.leftAnchor="0.0"
+              AnchorPane.rightAnchor="0.0">
+            <children>
+                <Label fx:id="lblAlumno" text="Nombre Apellidos" />
+                <Label fx:id="lblCurso" text="DAM1" />
+                <Label text="▼" style="-fx-font-size: 26px; -fx-text-fill: white;" />
+            </children>
+        </VBox>
+
+        <!-- Ruleta -->
+        <StackPane prefWidth="900.0" prefHeight="600.0"
+                   pickOnBounds="false"
+                   AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <children>
+                <Canvas fx:id="canvas" width="380.0" height="380.0"/>
+            </children>
+        </StackPane>
+
+        <!-- Botón y resultado -->
+        <VBox spacing="8.0" alignment="CENTER"
+              AnchorPane.bottomAnchor="24.0"
+              AnchorPane.leftAnchor="0.0"
+              AnchorPane.rightAnchor="0.0">
+            <children>
+                <Button fx:id="btnGirar" text="GIRAR" onAction="#girar" prefWidth="160.0" />
+                <Label fx:id="lblResultado" text="" />
+                <Label fx:id="lblDetalle" text="" wrapText="true" maxWidth="680.0" />
+            </children>
+        </VBox>
+
+        <!-- Botón volver (AL FINAL para que quede arriba del todo) -->
+        <Button fx:id="btnVolver"
+                text="← VOLVER"
+                style="-fx-background-color: rgba(0,0,0,0.5); -fx-text-fill: #ffb300; -fx-font-weight: bold;"
+                onAction="#volverAlInicio"
+                AnchorPane.topAnchor="10.0" AnchorPane.leftAnchor="10.0" />
+
+    </children>
+</AnchorPane>
